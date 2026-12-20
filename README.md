@@ -2,7 +2,7 @@
 
 ## English
 
-Practical Linux and cloud lab, done on December 20, 2026 as part of my Computer Networks, infrastructure and AWS Cloud Practitioner studies.
+Practical Linux and cloud lab, done on December 20, 2026 as part of my Computer Networks and infrastructure studies.
 
 **Goal:** practice installing Linux in different environments and accessing servers remotely via SSH, with password and with key.
 
@@ -77,10 +77,9 @@ I created an Ubuntu instance in **Amazon EC2** and accessed it remotely. In the 
 Steps:
 
 1. Create the instance in the EC2 console (Ubuntu image)
-2. Download the private key `.pem` and keep it in a safe place
-3. Configure the Security Group to release port 22 (SSH) **only for my IP**
-4. Convert `.pem` to `.ppk` in PuTTYgen (PuTTY format)
-5. Connect in PuTTY with the instance's public IP + `.ppk` key
+2. Download the private key `.pem`
+3. Convert `.pem` to `.ppk` in PuTTYgen (PuTTY format)
+4. Connect in PuTTY with the instance's public IP + `.ppk` key
 
 <img src="imagens/06-putty-chave-ppk.jpg" alt="PuTTY configured with the .ppk private key for SSH access" width="640">
 
@@ -96,14 +95,7 @@ Equivalent command in the terminal:
 ssh -i chave.pem usuario@IP_PUBLICO
 ```
 
-**What I learned:** difference between password and key; `.pem` vs. `.ppk`; Security Group works as the instance's firewall; public IP vs. private IP.
-
-### Good practices applied
-
-- SSH released in the Security Group only for my IP (never `0.0.0.0/0` for port 22)
-- Private key stored outside the repository (never commit `.pem` or `.ppk`)
-- Instance shut down/terminated after the lab to avoid unnecessary costs
-- Passwords and keys outside versioning
+**What I learned:** difference between password and key; `.pem` vs. `.ppk`; public IP vs. private IP.
 
 ### Commands used
 
@@ -128,20 +120,13 @@ ssh -i chave.pem usuario@IP_PUBLICO
 - Amazon EC2 (AWS)
 - SSH (password and key)
 
-### Next steps
-
-- Harden SSH: disable password login and use only key in the VM too
-- Create a non-root user with sudo
-- Test file transfer with SCP/SFTP
-- Automate instance creation with AWS CLI
-
 *Lab documented by Ana Caroliny Fernandes Machado — Computer Networks student, studying Infrastructure, Cloud and DevOps.*
 
 ---
 
 ## Português
 
-Laboratório prático de Linux e nuvem, feito em 20/12/2026 como parte dos meus estudos de Redes de Computadores, infraestrutura e AWS Cloud Practitioner.
+Laboratório prático de Linux e nuvem, feito em 20/12/2026 como parte dos meus estudos de Redes de Computadores e infraestrutura.
 
 **Objetivo:** praticar instalação de Linux em diferentes ambientes e acessar servidores remotamente por SSH, com senha e com chave.
 
@@ -216,10 +201,9 @@ Criei uma instância Ubuntu no **Amazon EC2** e acessei remotamente. Na nuvem, a
 Passos:
 
 1. Criar a instância no console do EC2 (imagem Ubuntu)
-2. Baixar a chave privada `.pem` e guardar em local seguro
-3. Configurar o Security Group para liberar a porta 22 (SSH) **somente para o meu IP**
-4. Converter `.pem` para `.ppk` no PuTTYgen (formato do PuTTY)
-5. Conectar no PuTTY com o IP público da instância + chave `.ppk`
+2. Baixar a chave privada `.pem`
+3. Converter `.pem` para `.ppk` no PuTTYgen (formato do PuTTY)
+4. Conectar no PuTTY com o IP público da instância + chave `.ppk`
 
 <img src="imagens/06-putty-chave-ppk.jpg" alt="PuTTY configurado com a chave privada .ppk para acesso SSH" width="640">
 
@@ -235,14 +219,7 @@ Comando equivalente no terminal:
 ssh -i chave.pem usuario@IP_PUBLICO
 ```
 
-**O que aprendi:** diferença entre senha e chave; `.pem` vs. `.ppk`; Security Group funciona como firewall da instância; IP público vs. IP privado.
-
-### Boas práticas aplicadas
-
-- SSH liberado no Security Group somente para o meu IP (nunca `0.0.0.0/0` para a porta 22)
-- Chave privada guardada fora do repositório (nunca commitar `.pem` ou `.ppk`)
-- Instância desligada/terminada após o laboratório para evitar custos desnecessários
-- Senhas e chaves fora do versionamento
+**O que aprendi:** diferença entre senha e chave; `.pem` vs. `.ppk`; IP público vs. IP privado.
 
 ### Comandos utilizados
 
@@ -266,12 +243,5 @@ ssh -i chave.pem usuario@IP_PUBLICO
 - PuTTY e PuTTYgen
 - Amazon EC2 (AWS)
 - SSH (senha e chave)
-
-### Próximos passos
-
-- Endurecer o SSH: desabilitar login por senha e usar só chave também na VM
-- Criar usuário não-root com sudo
-- Testar transferência de arquivos com SCP/SFTP
-- Automatizar a criação da instância com AWS CLI
 
 *Laboratório documentado por Ana Caroliny Fernandes Machado — estudante de Redes de Computadores, estudando Infraestrutura, Cloud e DevOps.*
