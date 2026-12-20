@@ -20,9 +20,13 @@ Practical Linux and cloud lab, done on December 20, 2026 as part of my Computer 
 
 WSL (Windows Subsystem for Linux) runs Linux inside Windows, without dual boot and without a heavy VM. Useful for studying the terminal, commands and scripts in day-to-day work.
 
-<img src="images/01-wsl-ubuntu.png" alt="Ubuntu running in WSL" width="640">
+<img src="imagens/01-wsl-erro-instalador-kernel.png" alt="WSL installation showing a kernel installer error" width="640">
 
-*Ubuntu running in WSL, inside Windows.*
+*WSL installation: kernel installer error.*
+
+<img src="imagens/02-wsl-install-powershell.png" alt="Installing WSL from PowerShell on Windows" width="640">
+
+*Installing WSL from PowerShell.*
 
 **What I learned:** basic commands (`ls`, `cd`, `pwd`, `whoami`), permissions and filesystem organization.
 
@@ -34,9 +38,9 @@ I created a virtual machine with Ubuntu Server in VirtualBox, with the network c
 - Network: Bridge
 - Access: the VirtualBox local console itself, at the start
 
-<img src="images/02-vm-ubuntu-server.png" alt="Ubuntu Server virtual machine in VirtualBox" width="640">
+<img src="imagens/03-virtualbox-rede-bridge.png" alt="VirtualBox network settings configured in Bridge mode" width="640">
 
-*Ubuntu Server virtual machine running in VirtualBox.*
+*VirtualBox network configured in Bridge mode.*
 
 **What I learned:** difference between NAT and Bridge, installing an operating system in a VM, concept of virtual machine vs. physical machine.
 
@@ -52,11 +56,15 @@ sudo systemctl start ssh
 sudo systemctl status ssh
 ```
 
+<img src="imagens/04-erro-404-apt.png" alt="404 error while updating packages with apt in Ubuntu" width="640">
+
+*404 error while updating packages with apt.*
+
 With SSH active on port 22, I connected from Windows using **PuTTY**, informing the VM's IP and username/password.
 
-<img src="images/03-putty-ssh-vm.png" alt="SSH access to the VM via PuTTY" width="640">
+<img src="imagens/05-vm-ubuntu-server-ssh.jpg" alt="Ubuntu Server virtual machine accessed via SSH" width="640">
 
-*Remote access to the VM via PuTTY, with username and password.*
+*Ubuntu Server VM accessed via SSH.*
 
 **What I learned:** SSH is the standard protocol for remote server administration; port 22 is the default; username and password authenticate the access.
 
@@ -74,9 +82,13 @@ Steps:
 4. Convert `.pem` to `.ppk` in PuTTYgen (PuTTY format)
 5. Connect in PuTTY with the instance's public IP + `.ppk` key
 
-<img src="images/04-aws-ec2.png" alt="Ubuntu instance in Amazon EC2" width="640">
+<img src="imagens/06-putty-chave-ppk.jpg" alt="PuTTY configured with the .ppk private key for SSH access" width="640">
 
-*Ubuntu instance created in Amazon EC2.*
+*PuTTY configured with the .ppk private key.*
+
+<img src="imagens/07-ec2-ubuntu-conectada.jpg" alt="Connected via SSH to the Ubuntu instance in Amazon EC2" width="640">
+
+*Connected to the Ubuntu instance in Amazon EC2.*
 
 Equivalent command in the terminal:
 
@@ -147,9 +159,13 @@ Laboratório prático de Linux e nuvem, feito em 20/12/2026 como parte dos meus 
 
 O WSL (Subsistema do Windows para Linux) roda Linux dentro do Windows, sem dual boot e sem VM pesada. Útil para estudar terminal, comandos e scripts no dia a dia.
 
-<img src="images/01-wsl-ubuntu.png" alt="Ubuntu rodando no WSL" width="640">
+<img src="imagens/01-wsl-erro-instalador-kernel.png" alt="Instalação do WSL mostrando erro do instalador do kernel" width="640">
 
-*Ubuntu rodando no WSL, dentro do Windows.*
+*Instalação do WSL: erro do instalador do kernel.*
+
+<img src="imagens/02-wsl-install-powershell.png" alt="Instalação do WSL pelo PowerShell no Windows" width="640">
+
+*Instalação do WSL pelo PowerShell.*
 
 **O que aprendi:** comandos básicos (`ls`, `cd`, `pwd`, `whoami`), permissões e organização do sistema de arquivos.
 
@@ -161,9 +177,9 @@ Criei uma máquina virtual com Ubuntu Server no VirtualBox, com a rede configura
 - Rede: Bridge
 - Acesso: console local do próprio VirtualBox, no início
 
-<img src="images/02-vm-ubuntu-server.png" alt="Máquina virtual Ubuntu Server no VirtualBox" width="640">
+<img src="imagens/03-virtualbox-rede-bridge.png" alt="Configuração de rede do VirtualBox em modo Bridge" width="640">
 
-*Máquina virtual Ubuntu Server rodando no VirtualBox.*
+*Rede do VirtualBox configurada em modo Bridge.*
 
 **O que aprendi:** diferença entre NAT e Bridge, instalação de sistema operacional em VM, conceito de máquina virtual vs. máquina física.
 
@@ -179,11 +195,15 @@ sudo systemctl start ssh
 sudo systemctl status ssh
 ```
 
+<img src="imagens/04-erro-404-apt.png" alt="Erro 404 ao atualizar pacotes com o apt no Ubuntu" width="640">
+
+*Erro 404 ao atualizar pacotes com o apt.*
+
 Com o SSH ativo na porta 22, conectei pelo Windows usando o **PuTTY**, informando o IP da VM e usuário/senha.
 
-<img src="images/03-putty-ssh-vm.png" alt="Acesso SSH à VM pelo PuTTY" width="640">
+<img src="imagens/05-vm-ubuntu-server-ssh.jpg" alt="Máquina virtual Ubuntu Server acessada via SSH" width="640">
 
-*Acesso remoto à VM pelo PuTTY, com usuário e senha.*
+*VM Ubuntu Server acessada via SSH.*
 
 **O que aprendi:** SSH é o protocolo padrão de administração remota de servidores; a porta 22 é a padrão; usuário e senha autenticam o acesso.
 
@@ -201,9 +221,13 @@ Passos:
 4. Converter `.pem` para `.ppk` no PuTTYgen (formato do PuTTY)
 5. Conectar no PuTTY com o IP público da instância + chave `.ppk`
 
-<img src="images/04-aws-ec2.png" alt="Instância Ubuntu no Amazon EC2" width="640">
+<img src="imagens/06-putty-chave-ppk.jpg" alt="PuTTY configurado com a chave privada .ppk para acesso SSH" width="640">
 
-*Instância Ubuntu criada no Amazon EC2.*
+*PuTTY configurado com a chave privada .ppk.*
+
+<img src="imagens/07-ec2-ubuntu-conectada.jpg" alt="Conectada via SSH à instância Ubuntu no Amazon EC2" width="640">
+
+*Conectada à instância Ubuntu no Amazon EC2.*
 
 Comando equivalente no terminal:
 
