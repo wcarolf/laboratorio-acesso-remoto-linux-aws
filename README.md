@@ -28,8 +28,6 @@ WSL (Windows Subsystem for Linux) runs Linux inside Windows, without dual boot a
 
 *Installing WSL from PowerShell.*
 
-**What I learned:** basic commands (`ls`, `cd`, `pwd`, `whoami`), permissions and filesystem organization.
-
 ### 2. Ubuntu Server VM (VirtualBox)
 
 I created a virtual machine with Ubuntu Server in VirtualBox, with the network configured in **Bridge** mode. That way, the VM gets its own IP on the local network (like another computer on the network) and can be accessed from Windows.
@@ -151,8 +149,6 @@ O WSL (Subsistema do Windows para Linux) roda Linux dentro do Windows, sem dual 
 <img src="imagens/02-wsl-install-powershell.png" alt="Instalação do WSL pelo PowerShell no Windows" width="640">
 
 *Instalação do WSL pelo PowerShell.*
-
-**O que aprendi:** comandos básicos (`ls`, `cd`, `pwd`, `whoami`), permissões e organização do sistema de arquivos.
 
 ### 2. VM Ubuntu Server (VirtualBox)
 
