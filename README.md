@@ -1,5 +1,7 @@
 # Remote Access Lab: WSL, VirtualBox and AWS EC2 | Laboratório de Acesso Remoto: WSL, VirtualBox e AWS EC2
 
+[Want to read in English? Click here](#english) | [Quer ler em português? Clique aqui](#português)
+
 ## English
 
 Practical Linux and cloud lab, done on December 20, 2026 as part of my Computer Networks and infrastructure studies.
