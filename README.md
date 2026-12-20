@@ -26,12 +26,18 @@ wsl -l -v
 
 **Problema:** o instalador do kernel do WSL (`.msi`) deu o erro *"This update only applies to machines with the Windows Subsystem for Linux"*, mesmo com os recursos ativados e o PC reiniciado.
 
+<p align="center"><img src="imagens/01-wsl-erro-instalador-kernel.png" alt="Erro do instalador do kernel do WSL" width="480"><br><em>Erro do instalador .msi do kernel do WSL</em></p>
+
 **Solução:** o método do `.msi` é antigo. Rodar `wsl --install` direto no PowerShell (como administrador) instalou o WSL e o Ubuntu.
+
+<p align="center"><img src="imagens/02-wsl-install-powershell.png" alt="wsl --install no PowerShell" width="700"><br><em>WSL e Ubuntu instalados com <code>wsl --install</code></em></p>
 
 ## 2. VM Ubuntu Server no VirtualBox
 
 - Instalação do Ubuntu Server em uma máquina virtual.
 - Rede em modo **Bridge** (a VM recebe um IP da rede local). Com **NAT**, o acesso de fora exige redirecionamento de portas.
+
+<p align="center"><img src="imagens/03-virtualbox-rede-bridge.png" alt="Configuração de rede Bridge no VirtualBox" width="480"><br><em>Placa de rede em modo Bridge (MAC ocultado)</em></p>
 
 ## 3. OpenSSH na VM
 
@@ -47,6 +53,8 @@ sudo systemctl status ssh
 
 **Solução:** rodar `sudo apt update` antes de instalar.
 
+<p align="center"><img src="imagens/04-erro-404-apt.png" alt="Erro 404 no apt install" width="700"><br><em>Erro 404 na instalação do OpenSSH, resolvido com <code>sudo apt update</code></em></p>
+
 ## 4. Acesso remoto com senha
 
 Descobrindo o IP da VM:
@@ -58,6 +66,8 @@ ip a
 O IP aparece em `inet` na interface de rede (por exemplo `enp0s3`). O `/24` depois do IP é a máscara de rede, e não faz parte do endereço.
 
 No **PuTTY**: Host Name = IP da VM, Port = `22`, Connection type = SSH.
+
+<p align="center"><img src="imagens/05-vm-ubuntu-server-ssh.jpg" alt="Login na VM Ubuntu Server" width="380"><br><em>VM Ubuntu Server acessada (IPs ocultados)</em></p>
 
 No terminal Linux:
 
@@ -89,6 +99,8 @@ O PuTTY não lê `.pem`. Converti com o **PuTTYgen**:
 3. PuTTY → Connection → SSH → Auth → Credentials → escolher a `.ppk`
 4. Host Name = IPv4 público da instância, Port = `22` → Open
 5. Login as: `ubuntu`
+
+<p align="center"><img src="imagens/06-putty-chave-ppk.jpg" alt="Seleção da chave .ppk no PuTTY" width="380">&nbsp;&nbsp;<img src="imagens/07-ec2-ubuntu-conectada.jpg" alt="EC2 Ubuntu conectada pelo PuTTY" width="380"><br><em>Chave .ppk no PuTTY e EC2 conectada (IPs, IDs e conta ocultados)</em></p>
 
 ## Senha ou chave?
 
