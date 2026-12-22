@@ -1,0 +1,3 @@
+# chaves privadas nunca vao para o repositorio
+*.pem
+*.ppk

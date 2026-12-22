@@ -97,6 +97,12 @@ ssh -i chave.pem usuario@IP_PUBLICO
 
 **What I learned:** difference between password and key; `.pem` vs. `.ppk`; public IP vs. private IP.
 
+### Problem and how I solved it
+
+| Problem | Solution |
+|---|---|
+| `404 Not Found` while installing OpenSSH (outdated package list) | Ran `sudo apt update` and installed again |
+
 ### Commands used
 
 | Command | What it is for |
@@ -218,6 +224,12 @@ ssh -i chave.pem usuario@IP_PUBLICO
 ```
 
 **O que aprendi:** diferença entre senha e chave; `.pem` vs. `.ppk`; IP público vs. IP privado.
+
+### Problema e como resolvi
+
+| Problema | Solução |
+|---|---|
+| `404 Not Found` ao instalar o OpenSSH (lista de pacotes desatualizada) | Rodei `sudo apt update` e instalei de novo |
 
 ### Comandos utilizados
 
