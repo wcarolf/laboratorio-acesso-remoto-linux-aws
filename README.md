@@ -4,9 +4,9 @@
 
 ## English
 
-Practical Linux and cloud lab, done on December 20, 2026 as part of my Computer Networks and infrastructure studies.
+Practical Ubuntu Server, WSL and cloud lab, done on December 20, 2026 as part of my Computer Networks and infrastructure studies.
 
-**Goal:** practice installing Linux in different environments and accessing servers remotely via SSH, with password and with key.
+**Goal:** practice installing Ubuntu in different environments and accessing servers remotely via SSH, with password and with key.
 
 ### What was done
 
@@ -133,9 +133,9 @@ ssh -i chave.pem usuario@IP_PUBLICO
 
 ## Português
 
-Laboratório prático de Linux e nuvem, feito em 20/12/2026 como parte dos meus estudos de Redes de Computadores e infraestrutura.
+Laboratório prático de Ubuntu Server, WSL e nuvem, feito em 20/12/2026 como parte dos meus estudos de Redes de Computadores e infraestrutura.
 
-**Objetivo:** praticar instalação de Linux em diferentes ambientes e acessar servidores remotamente por SSH, com senha e com chave.
+**Objetivo:** praticar instalação de Ubuntu em diferentes ambientes e acessar servidores remotamente por SSH, com senha e com chave.
 
 ### O que foi feito
 
