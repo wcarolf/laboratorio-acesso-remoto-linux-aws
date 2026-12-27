@@ -101,6 +101,7 @@ ssh -i chave.pem usuario@IP_PUBLICO
 
 | Problem | Solution |
 |---|---|
+| WSL kernel installer said it only applies to machines with WSL | Enabled WSL and Virtual Machine Platform with `dism.exe`, then ran `wsl --install` |
 | `404 Not Found` while installing OpenSSH (outdated package list) | Ran `sudo apt update` and installed again |
 
 ### Commands used
@@ -229,6 +230,7 @@ ssh -i chave.pem usuario@IP_PUBLICO
 
 | Problema | Solução |
 |---|---|
+| Instalador do kernel dizia que só se aplica a máquinas com WSL | Habilitei o WSL e a Plataforma de Máquina Virtual com `dism.exe` e rodei `wsl --install` |
 | `404 Not Found` ao instalar o OpenSSH (lista de pacotes desatualizada) | Rodei `sudo apt update` e instalei de novo |
 
 ### Comandos utilizados
